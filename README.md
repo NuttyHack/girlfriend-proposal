@@ -13,5 +13,3 @@ A responsive, single-page romantic proposal experience built with React, TypeScr
 ## Personalize it
 
 Edit the text in `src/App.tsx`: the greeting, question, celebration note and date invitation are all there. Replace the Unsplash image URL in `src/App.tsx` and `src/styles.css` with a photo you have permission to use. The gentle chime is synthesized locally and starts only after the visitor taps the sound control.
-
-The project does not need Replit or an account. To share it as a public link later, deploy the folder to a static hosting service; the `dist` folder from `npm run build` is the production site.
